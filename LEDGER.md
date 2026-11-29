@@ -76,3 +76,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 66 | 2026-11-26 | Kamal Khatwani (via Claude) | Work (99%) on #43: Formy can reply to a comment on new Reddit | 1,188 | provisional | https://github.com/kamal0808/formy/pull/41 |
 | 67 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #54: Formy presses delete and remove buttons after your yes to each one | 12 | provisional | https://github.com/kamal0808/formy/pull/47 |
 | 68 | 2026-11-29 | Kamal Khatwani | Work (99%) on #54: Formy presses delete and remove buttons after your yes to each one | 1,188 | provisional | https://github.com/kamal0808/formy/pull/47 |
+| 69 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #55: Formy asks your yes before uninstall, revoke, trash and similar | 8 | provisional | https://github.com/kamal0808/formy/pull/48 |
+| 70 | 2026-11-29 | Kamal Khatwani | Work (99%) on #55: Formy asks your yes before uninstall, revoke, trash and similar | 792 | provisional | https://github.com/kamal0808/formy/pull/48 |
