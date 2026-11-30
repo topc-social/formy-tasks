@@ -82,3 +82,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 72 | 2026-11-30 | Kamal Khatwani | Work (99%) on #37: Formy's site shows the measured token numbers vs Playwright | 346 | provisional | https://github.com/kamal0808/formy/pull/45 |
 | 73 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #51: Formy's landing page looks and reads like Phusphus and Profiley | 40 | provisional | https://github.com/kamal0808/formy/pull/45 |
 | 74 | 2026-11-30 | Kamal Khatwani | Work (99%) on #51: Formy's landing page looks and reads like Phusphus and Profiley | 3,960 | provisional | https://github.com/kamal0808/formy/pull/45 |
+| 75 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #52: Formy's landing page copy that makes strangers want it | 60 | provisional | https://github.com/kamal0808/formy/pull/45 |
+| 76 | 2026-11-30 | Kamal Khatwani | Work (99%) on #52: Formy's landing page copy that makes strangers want it | 5,940 | provisional | https://github.com/kamal0808/formy/pull/45 |
