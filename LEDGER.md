@@ -78,3 +78,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 68 | 2026-11-29 | Kamal Khatwani | Work (99%) on #54: Formy presses delete and remove buttons after your yes to each one | 1,188 | provisional | https://github.com/kamal0808/formy/pull/47 |
 | 69 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #55: Formy asks your yes before uninstall, revoke, trash and similar | 8 | provisional | https://github.com/kamal0808/formy/pull/48 |
 | 70 | 2026-11-29 | Kamal Khatwani | Work (99%) on #55: Formy asks your yes before uninstall, revoke, trash and similar | 792 | provisional | https://github.com/kamal0808/formy/pull/48 |
+| 71 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #37: Formy's site shows the measured token numbers vs Playwright | 4 | provisional | https://github.com/kamal0808/formy/pull/45 |
+| 72 | 2026-11-30 | Kamal Khatwani | Work (99%) on #37: Formy's site shows the measured token numbers vs Playwright | 346 | provisional | https://github.com/kamal0808/formy/pull/45 |
