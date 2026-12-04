@@ -96,3 +96,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 86 | 2026-12-05 | Kamal Khatwani | Work (99%) on #59: Formy becomes Sidle: page, add-on name and sidle.topc.social | 1,782 | provisional | https://github.com/kamal0808/formy/pull/51 |
 | 87 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #60: Sidle's page shows everything it does for you, from real use | 45 | provisional | https://github.com/kamal0808/formy/pull/51 |
 | 88 | 2026-12-05 | Kamal Khatwani | Work (99%) on #60: Sidle's page shows everything it does for you, from real use | 4,455 | provisional | https://github.com/kamal0808/formy/pull/51 |
+| 89 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #62: Sidle's page shows what it does in a 20-second film, not text | 40 | provisional | https://github.com/kamal0808/formy/pull/51 |
+| 90 | 2026-12-05 | Kamal Khatwani | Work (99%) on #62: Sidle's page shows what it does in a 20-second film, not text | 3,960 | provisional | https://github.com/kamal0808/formy/pull/51 |
