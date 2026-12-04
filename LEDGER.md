@@ -90,3 +90,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 80 | 2026-12-01 | Kamal Khatwani | Work (99%) on #41: Formy fills password boxes from a one-time secret, so the password never shows in chat | 1,782 | provisional | https://github.com/kamal0808/formy/pull/39 |
 | 81 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #35: A new name for Formy, now that it browses, not just fills forms | 18 | provisional | https://github.com/topc-social/formy-tasks/issues/35 |
 | 82 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on #35: A new name for Formy, now that it browses, not just fills forms | 1,782 | provisional | https://github.com/topc-social/formy-tasks/issues/35 |
+| 83 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #57: Formy's page reads as a browser agent, with real clips and AI logos | 67 | provisional | https://github.com/kamal0808/formy/pull/51 |
+| 84 | 2026-12-05 | Kamal Khatwani | Work (99%) on #57: Formy's page reads as a browser agent, with real clips and AI logos | 6,633 | provisional | https://github.com/kamal0808/formy/pull/51 |
