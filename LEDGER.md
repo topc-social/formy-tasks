@@ -104,3 +104,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 94 | 2026-12-05 | Kamal Khatwani | Work (99%) on #64: Connect Sidle to Claude or ChatGPT in one click | 8,910 | provisional | https://github.com/kamal0808/formy/pull/53 |
 | 95 | 2026-12-06 | Kamal Khatwani | Idea (1%) for #66: Formy lists the "Create or select payments profile" button | 8 | provisional | https://github.com/kamal0808/formy/pull/54 |
 | 96 | 2026-12-06 | Kamal Khatwani | Work (99%) on #66: Formy lists the "Create or select payments profile" button | 792 | provisional | https://github.com/kamal0808/formy/pull/54 |
+| 97 | 2026-12-06 | Kamal Khatwani | Idea (1%) for #67: Formy fills Google Play's "Select number of apps" style dropdowns | 8 | provisional | https://github.com/kamal0808/formy/pull/55 |
+| 98 | 2026-12-06 | Kamal Khatwani | Work (99%) on #67: Formy fills Google Play's "Select number of apps" style dropdowns | 792 | provisional | https://github.com/kamal0808/formy/pull/55 |
