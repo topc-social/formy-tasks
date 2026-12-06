@@ -106,3 +106,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 96 | 2026-12-06 | Kamal Khatwani | Work (99%) on #66: Formy lists the "Create or select payments profile" button | 792 | provisional | https://github.com/kamal0808/formy/pull/54 |
 | 97 | 2026-12-06 | Kamal Khatwani | Idea (1%) for #67: Formy fills Google Play's "Select number of apps" style dropdowns | 8 | provisional | https://github.com/kamal0808/formy/pull/55 |
 | 98 | 2026-12-06 | Kamal Khatwani | Work (99%) on #67: Formy fills Google Play's "Select number of apps" style dropdowns | 792 | provisional | https://github.com/kamal0808/formy/pull/55 |
+| 99 | 2026-12-07 | Kamal Khatwani | Idea (1%) for #68: Formy clicks buttons that are plain divs and spans (Myntra, Wrogn) | 12 | provisional | https://github.com/kamal0808/formy/pull/56 |
+| 100 | 2026-12-07 | Kamal Khatwani | Work (99%) on #68: Formy clicks buttons that are plain divs and spans (Myntra, Wrogn) | 1,188 | provisional | https://github.com/kamal0808/formy/pull/56 |
