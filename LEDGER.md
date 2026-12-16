@@ -110,3 +110,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 100 | 2026-12-07 | Kamal Khatwani | Work (99%) on #68: Formy clicks buttons that are plain divs and spans (Myntra, Wrogn) | 1,188 | provisional | https://github.com/kamal0808/formy/pull/56 |
 | 101 | 2026-12-10 | Kamal Khatwani | Idea (1%) for #72: Formy sees page parts that show up a few seconds after load | 12 | provisional | https://github.com/kamal0808/formy/pull/60 |
 | 102 | 2026-12-10 | Kamal Khatwani | Work (99%) on #72: Formy sees page parts that show up a few seconds after load | 1,188 | provisional | https://github.com/kamal0808/formy/pull/60 |
+| 103 | 2026-12-16 | Kamal Khatwani | Idea (1%) for #73: Sidle saves a text captcha's picture so a person can read it | 18 | provisional | https://github.com/kamal0808/formy/pull/61 |
+| 104 | 2026-12-16 | Kamal Khatwani | Work (99%) on #73: Sidle saves a text captcha's picture so a person can read it | 1,782 | provisional | https://github.com/kamal0808/formy/pull/61 |
